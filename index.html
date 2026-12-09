@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Hang Zeng (曾航), computational mathematics researcher. Research in Monte Carlo estimation, numerical analysis, and machine learning.">
+<title>Hang Zeng · 曾航</title>
+<style>
+:root{color-scheme:light;--paper:#fff;--ink:#192622;--muted:#53625c;--line:#dcded6;--accent:#21624e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,-apple-system,sans-serif}
+main{max-width:780px;margin:0 auto;padding:0 32px 40px} nav{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)} nav a{font-size:.86rem;text-decoration:none} nav a:first-child{margin-right:auto;font-weight:650;color:var(--ink)} header{padding-top:42px} section,header{scroll-margin-top:16px} .entry{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.35em 1.2em;padding:12px 0} .entry+.entry{border-top:1px solid var(--line)} .entry p{margin:3px 0 0;color:var(--muted)} .entry time{color:var(--muted);font-size:.86rem;white-space:nowrap} @media(max-width:520px){.entry{grid-template-columns:1fr}nav a:first-child{width:100%;margin:0}header{padding-top:26px}}
+header{padding-bottom:35px;border-bottom:1px solid var(--line)}
+.kicker,.tag{color:var(--accent);font-size:.78rem;font-weight:650;letter-spacing:.1em;text-transform:uppercase}
+h1,h2{font-family:Georgia,"Times New Roman",serif;line-height:1.16;font-weight:500}
+h1{margin:12px 0 16px;font-size:clamp(3rem,8vw,5rem);letter-spacing:-.05em}
+.name-zh{display:inline-block;margin-left:.4em;font:400 clamp(1rem,3vw,1.65rem)/1.2 system-ui,sans-serif;letter-spacing:.04em;color:var(--muted);vertical-align:middle}
+h2{font-size:2rem;margin:0 0 18px;letter-spacing:-.025em}
+p{margin:0 0 .8em}
+.intro{max-width:62ch}
+a{color:var(--accent);text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+section{padding:30px 0;border-bottom:1px solid var(--line)}
+.work{list-style:none;margin:0;padding:0}
+.work li+li{margin-top:24px}
+.work h3{margin:2px 0 4px;font-size:1.04rem;line-height:1.4}
+.authors,footer{color:var(--muted);font-size:.92rem}
+footer{padding-top:22px}
+@media(max-width:520px){main{padding:0 22px 28px}header{padding-bottom:26px}section{padding:25px 0}.name-zh{margin-left:.25em}}
+</style>
+</head>
+<body>
+<main>
+<!-- Edit the text and links in this file. GitHub Pages publishes the main branch. -->
+<nav aria-label="On this page">
+<a href="#about">Hang Zeng</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#research">Selected Work</a><a href="https://github.com/freezeng123456">GitHub</a>
+</nav>
+<header id="about">
+<div class="kicker">Computational Mathematics</div>
+<h1>Hang Zeng <span class="name-zh" lang="zh-Hans">曾航</span></h1>
+<p class="intro">I am a master’s student in computational mathematics at the University of Chinese Academy of Sciences. My research is based at the Academy of Mathematics and Systems Science, Chinese Academy of Sciences, where I am supervised by Professor Tao Zhou.</p>
+<p class="intro">I am interested in Monte Carlo estimation, numerical analysis, and machine learning, especially how mathematical structure can make stochastic computations more reliable or less expensive.</p>
+</header>
+<section aria-labelledby="experience">
+<h2 id="experience">Experience</h2>
+<div class="entry">
+<div><strong>Tencent · Shenzhen</strong><p>Machine Learning Engineer Intern (Ads Recommendation)</p></div><time>Jun–Aug 2026</time>
+</div>
+</section>
+<section aria-labelledby="education">
+<h2 id="education">Education</h2>
+<div class="entry"><div><strong>University of Chinese Academy of Sciences</strong><p>Master’s in Computational Mathematics · Research at AMSS, Chinese Academy of Sciences</p></div><time>Expected Jun 2027</time></div>
+<div class="entry"><div><strong>Tongji University</strong><p>BSc in Mathematics and Applied Mathematics</p></div></div>
+</section>
+<section aria-labelledby="research">
+<h2 id="research">Selected Work</h2>
+<ul class="work">
+<li><span class="tag">Randomized estimation</span><h3><a href="https://arxiv.org/abs/2611.19909">Variance Stable Gaussian Smoothing Estimator for Arbitrary High-order Derivatives</a></h3>
+<p class="authors">Shuixin Fang, Xuerui Wang, Hang Zeng, and Tao Zhou</p>
+<p>A Stein estimator that uses rotational symmetry to keep variance bounded as the smoothing radius shrinks, under local analyticity assumptions.</p></li>
+<li><span class="tag">Numerical differentiation</span><h3><a href="https://arxiv.org/abs/2611.02948">Efficient Numerical Evaluation of Arbitrary High-order Partial Derivatives via Algebraic Decomposition</a></h3>
+<p class="authors">Shuixin Fang and Hang Zeng</p>
+<p>Uses polynomial Waring decomposition to reconstruct mixed partial derivatives from directional derivatives.</p></li>
+<li><span class="tag">Open-source project</span><h3><a href="https://github.com/freezeng123456/MCoTTA">Momentum-Guided Subspace Tracking for Continual Test-Time Adaptation</a></h3>
+<p>Tracks directions that persist across test batches and uses them to guide model updates under changing input conditions.</p></li>
+</ul>
+</section>
+<footer><a href="https://github.com/freezeng123456">GitHub</a></footer>
+</main>
+</body>
+</html>
