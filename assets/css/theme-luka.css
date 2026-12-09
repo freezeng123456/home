@@ -973,4 +973,7 @@ body.theme-luka .cuhksz-emblem img { display: block; max-width: none; width: 265
 
 .education-emblem { display: grid; place-items: center; flex: 0 0 48px; width: 48px; height: 40px; margin-top: 2px; }
 body.theme-luka .education-emblem img { width: 40px; height: 40px; object-fit: contain; }
-.ucas-wordmark { color: #23457e; font-size: 11px; font-weight: 700; letter-spacing: .04em; border: 1px solid #dce4f0; border-radius: 6px; }
+
+/* Keep only the geometric crest from the institute's official masthead. */
+.amss-emblem { position: relative; display: block; width: 38px; height: 38px; overflow: hidden; }
+body.theme-luka .education-emblem .amss-emblem img { position: absolute; top: 1px; left: 0; max-width: none; width: 270px; height: 78px; object-fit: fill; filter: brightness(0) saturate(100%) invert(22%) sepia(26%) saturate(2698%) hue-rotate(181deg) brightness(87%) contrast(91%); }
