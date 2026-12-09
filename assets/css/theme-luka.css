@@ -966,3 +966,7 @@ body.theme-luka .publications ol.bibliography li .title { margin-top: 2px; font-
  body.theme-luka .section-title { margin-bottom: 15px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Keep just the crest from CUHK-Shenzhen's official wordmark. */
+.cuhksz-emblem { display: block; flex: 0 0 48px; width: 48px; height: 38px; overflow: hidden; margin-top: 2px; }
+body.theme-luka .cuhksz-emblem img { display: block; max-width: none; width: 265px; height: 38px; }
